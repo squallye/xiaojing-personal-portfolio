@@ -28,12 +28,11 @@ To translate internal flow oscillation into wide-area spray coverage, downstream
 | **Oscillator Only** | Unrestricted | 17.7 kPa | 0.00 – 1.75 | 1.75 | Maximum pulsation, insufficient coverage |
 | **High-Density Array** | 90 | Low | 0.68 – 1.08 | 0.40 | Wide coverage, weak individual jet velocity |
 | **Baseline Array** | 45 | Moderate | 0.80 – 0.95 | 0.15 | Balanced pressure, moderate pulsation |
-| **40-Nozzle (Option 1)** | 40 (Outer closed) | Moderate | 0.82 – 0.93 | 0.11 | Narrower spray footprint |
 | **40-Nozzle (Option 2 — Selected)** | **40 (Middle closed)** | **Moderate** | **0.80 – 0.96** | **0.16** | **Optimal balance: wide outer ring + strong pulse** |
 | **Restricted Array** | 30 | 73.4 kPa | 0.84 – 0.90 | 0.06 | High backpressure damps oscillation |
 | **Over-Restricted Array** | 20 | 146.0 kPa | 0.86 – 0.89 | 0.03 | Excessive pressure drop; oscillation suppressed |
 
-* **Why 40 Nozzles (Option 2) Won:** Closing 5 nozzles in the middle ring—while keeping the **outermost and inner nozzle rings open**—preserved a wide full-body spray envelope and boosted oscillation swing (`0.80–0.96 GPM`) compared to closing the outer ring (`Option 1`).
+* **Why 40 Nozzles (Option 2) Won:** Closing 5 nozzles in the middle ring—while keeping the **outermost and inner nozzle rings open**—preserved a wide full-body spray envelope and boosted oscillation swing (`0.80–0.96 GPM`)
 * **Orifice Diameter Fine-Tuning:** Further transient studies at **1.6 GPM** confirmed that enlarging massage nozzle orifices from **Ø1.2 mm** to **Ø1.6 mm** reduced flow resistance and increased per-channel pulsation amplitude from **±7.5%** to **±10%**.
 
 ![Selected 40-Nozzle Option 2 Layout and Oscillation Plot](/images/fluidic-40nozzle-opt2.jpg)
