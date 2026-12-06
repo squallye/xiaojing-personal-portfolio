@@ -1,7 +1,7 @@
 ---
 title: "Nonlinear Structural FEA: Faucet Cartridge Torque Qualification"
 description: "Multi-body frictional contact simulation in Ansys Mechanical evaluating ASME torque compliance, stress concentrations, and pre-tooling design optimization."
-pubDate: "2026-12-06"
+pubDate: "2022-03-19"
 heroImage: "/images/cartridge-fea-cover.jpg"
 ---
 

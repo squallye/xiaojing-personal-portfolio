@@ -1,7 +1,7 @@
 ---
 title: "Transient CFD Optimization: Fluidic Oscillator Showerhead"
 description: "Unsteady flow simulation in Creo Flow Analysis optimizing nozzle count (20 to 90 nozzles) to balance spray coverage, inlet backpressure, and rhythmic pulsation."
-pubDate: "2026-12-06"
+pubDate: "2025-05-30"
 heroImage: "/images/fluidic-oscillator-cover.jpg"
 ---
 

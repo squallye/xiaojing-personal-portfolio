@@ -1,7 +1,7 @@
 ---
 title: "Complex 3D Parametric CAD & Multi-Surface Modeling"
 description: "Feature-tree walkthroughs demonstrating advanced Class-A surfacing, intricate internal waterway coring, and DFM-ready parametric architecture."
-pubDate: "2026-12-05"
+pubDate: "2015-12-05"
 heroImage: "/images/complex-cad-cover.jpg"
 ---
 
