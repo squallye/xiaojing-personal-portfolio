@@ -42,3 +42,10 @@ This portfolio entry demonstrates end-to-end mechanical engineering documentatio
 
 * **Multi-Component Sub-Assembly:** Combines an extruded **PE-RT** flexible inner tube (`Ø4 mm` ID × `Ø6.35 mm` OD, `655.7 ± 2 mm` length) with precision-molded PE-RT hose/end adapters and **EPDM** O-ring seals.
 * **Sealing & Molding Controls:** Enlarged `2:1` section details specify critical O-ring gland groove diameters (`Ø5.8 ± 0.05 mm`, `Ø7.4 ± 0.05 mm`), lead-in chamfers (`45° × 0.2`), burr-free edges, and gate/parting-line approval requirements to prevent seal damage during automated assembly.
+
+### 5. Precision Injection-Molded Polymer Component (POM Acetal)
+![Injection-Molded POM Snap-Fit Socket Engineering Drawing](/images/plastic_injection_part.jpg)
+
+* **Material & Molding Specification:** Engineered in **POM (Celcon M90)** acetal copolymer (`4.51 cm³` shot volume) with **1.5 mm uniform nominal wall thickness**, **0.5° draft angles**, and **0.5 mm corner radii** to ensure clean mold ejection and prevent sink marks.
+* **Critical Snap-Fit & Sealing Interfaces (Details A & B, 4:1 Scale):** Specified tight radial and axial tolerances (`±0.1 mm` / `±0.15 mm`) under **ISO 2768-mK**, defining undercut retention lips and chamfered lead-ins for reliable mating with adjacent valve components.
+* **Tooling & PPAP Validation:** Incorporated **11 × 0.8 mm** radial slots and burr-free parting edges (`Edges Free of Burrs or Flash`), with dimensional tolerances refined and locked via **PPAP** first-article inspection feedback.
